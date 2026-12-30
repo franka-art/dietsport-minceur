@@ -1,0 +1,117 @@
+/* Dièt-sport minceur : toutes les couleurs du site sont ici */
+@font-face{font-family:Gabarito;src:url(fonts/gabarito-latin-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:Figtree;src:url(fonts/figtree-latin-wght-normal.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{
+  --feuille:#0e4a30;   /* vert foncé */
+  --plantain:#ffc933;  /* jaune */
+  --tomate:#c8321a;    /* rouge */
+  --clair:#eaf4e4;     /* vert très clair */
+  --encre:#14241b;     /* texte */
+  color-scheme:light;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--encre);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+img,svg{display:block;max-width:100%}
+img{height:auto}
+h1,h2,h3{font-family:Gabarito,system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5.4vw,60px);font-weight:800}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:750}
+h3{font-size:22px;font-weight:700}
+p,ul,ol{margin:14px 0 0;max-width:65ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--tomate);outline-offset:3px}
+.sauter{position:absolute;left:-999px}
+.sauter:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:9}
+
+/* Bandes pleine largeur */
+.bande{padding:clamp(44px,6vw,84px) max(5vw,16px,calc((100vw - 1200px)/2))}
+.verte{background:var(--feuille);color:#fff}
+.jaune{background:var(--plantain)}
+.claire{background:var(--clair)}
+
+/* En-tête */
+header{background:#fff;padding:12px max(5vw,16px,calc((100vw - 1200px)/2));display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 24px}
+.logo{font:800 23px/1 Gabarito,sans-serif;text-decoration:none;color:var(--feuille);display:flex;align-items:center;gap:10px;min-height:44px}
+.logo svg{width:36px;height:36px}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{padding:10px 14px;border-radius:99px;text-decoration:none;font-weight:600;min-height:44px}
+nav a:hover{background:var(--clair)}
+nav a[aria-current]{background:var(--feuille);color:#fff}
+#menu{display:none;font:700 16px Figtree,sans-serif;min-height:44px;padding:0 18px;border:0;border-radius:99px;background:var(--feuille);color:#fff}
+
+/* Haut de page */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);background:var(--feuille);color:#fff}
+.hero>div{padding:clamp(40px,6vw,88px) clamp(16px,4vw,64px) clamp(40px,6vw,88px) max(5vw,16px,calc((100vw - 1200px)/2));align-self:center}
+.hero p{font-size:19px;max-width:46ch}
+.hero img{width:100%;height:100%;max-height:640px;min-height:440px;object-fit:cover}
+.boutons{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.bouton{display:inline-flex;align-items:center;min-height:50px;padding:10px 24px;border-radius:99px;background:var(--plantain);color:var(--encre);font-weight:700;text-decoration:none}
+.bouton:hover{background:#ffd862}
+.bouton.rouge{background:var(--tomate);color:#fff}
+.bouton.rouge:hover{background:#a92813}
+.bouton.vide{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+
+/* Grilles */
+.deux{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px);align-items:center}
+.trois{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:36px}
+.trois img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px;margin-bottom:18px}
+.trois a{font-weight:700}
+.photo{width:100%;object-position:50% 22%;border-radius:22px;object-fit:cover;aspect-ratio:5/4}
+.haute{aspect-ratio:4/5;max-height:560px}
+.chiffre{font:800 clamp(48px,6vw,76px)/1 Gabarito,sans-serif;display:block;margin-bottom:8px}
+.source{font-size:15px;opacity:.85}
+.liste{padding:0;list-style:none}
+.liste li{padding:12px 0;border-top:1px solid color-mix(in srgb,currentColor 25%,transparent)}
+.liste b{display:block}
+ol.etapes{padding-left:1.3em}
+ol.etapes li{padding:6px 0 6px 6px}
+ol.etapes li::marker{font:800 20px Gabarito,sans-serif;color:var(--tomate)}
+
+/* Avant / après */
+.avant{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center;margin-top:28px}
+.avant svg{width:100%}
+
+/* Exercices */
+.exos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 32px;margin-top:36px}
+.exos svg{width:100%;background:var(--clair);border-radius:18px;margin-bottom:16px}
+.exos p{margin-top:6px}
+
+/* Tableaux */
+table{width:100%;border-collapse:collapse;margin-top:28px;background:#fff}
+th,td{text-align:left;vertical-align:top;padding:14px 16px;border-bottom:1px solid #c9dcc4}
+thead th{background:var(--feuille);color:#fff;font-weight:700}
+tbody th{font:700 19px/1.4 Gabarito,sans-serif;color:var(--feuille)}
+
+.contacts{display:grid;gap:26px;margin-top:30px}
+.contacts strong{display:block;font:750 clamp(20px,2.3vw,28px)/1.2 Gabarito,sans-serif;overflow-wrap:anywhere;margin-bottom:12px}
+details{border-top:1px solid #b9cfb3;padding:6px 0}
+summary{font-weight:700;padding:12px 0;cursor:pointer}
+details p{margin:0 0 14px}
+
+footer{background:var(--encre);color:#fff;padding:44px max(5vw,16px,calc((100vw - 1200px)/2));font-size:16px}
+footer .deux{align-items:start}
+footer p:first-child{margin-top:0}
+footer a{overflow-wrap:anywhere}
+
+@media(max-width:860px){
+  .js #menu{display:block}
+  .logo{font-size:20px}
+  header{gap:4px 8px}
+  nav{width:100%}
+  .js nav{display:none;flex-direction:column;padding-bottom:8px}
+  .js nav.ouvert{display:flex}
+  .hero{grid-template-columns:minmax(0,1fr)}
+  .hero img{min-height:0;height:auto;aspect-ratio:4/3;order:-1}
+  .deux,.trois,.avant{grid-template-columns:minmax(0,1fr)}
+  .avant svg{order:-1}
+  .exos{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 18px}
+}
+@media(max-width:600px){
+  .exos{grid-template-columns:minmax(0,1fr)}
+  thead{display:none}
+  tr{display:block;padding:14px 16px;border-bottom:1px solid #c9dcc4}
+  tbody th,td{display:block;border:0;padding:3px 0}
+  td::before{content:attr(data-l) " : ";font-weight:700}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
